@@ -13,4 +13,4 @@ Browse the documentation for each available species:
 | Bird |
 |------|
 | **[Crow](Crow)** |
-| **Blue Jay** |
+| **[Blue Jay](Blue Jay)** |
