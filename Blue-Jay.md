@@ -1,6 +1,6 @@
 # Spawn Data
 
-This page describes how the entity naturally spawns in the world.
+This page describes how the Blue Jay naturally spawns in the world.
 
 ---
 
@@ -8,18 +8,18 @@ This page describes how the entity naturally spawns in the world.
 
 | Property | Value | Description |
 |----------|------:|-------------|
-| **Spawn Weight** | `25` | Relative chance of spawning compared to other mobs. Higher values result in more frequent spawns. |
-| **Min Pack Size** | `1` | Minimum number of entities spawned together. |
-| **Max Pack Size** | `2` | Maximum number of entities spawned together. |
-| **Spawn in Bad Weather** | ❌ No | Whether the mob can spawn during rain or thunderstorms. |
-| **Spawn During Day** | ✅ Yes | Whether spawning is allowed during daytime. |
-| **Spawn During Night** | ❌ No | Whether spawning is allow. |
+| **Spawn Weight** | `25` | Relative chance of spawning compared to other birds. Higher values result in more frequent spawns. |
+| **Min Pack Size** | `1` | Minimum number of birds spawned together. |
+| **Max Pack Size** | `2` | Maximum number of birds spawned together. |
+| **Spawn in Bad Weather** | ❌ No | Whether the bird can spawn during rain or thunderstorms. |
+| **Spawn During Day** | ✅ Yes | Whether spawning is allowed during the day. |
+| **Spawn During Night** | ❌ No | Whether spawning is allowed during the night. |
 
 ---
 
 ## Allowed Biomes
 
-The mob can naturally spawn in biomes matching the following biome tags:
+The Blue Jay can naturally spawn in biomes matching the following biome tags:
 
 | Biome Tag |
 |-----------|
@@ -31,7 +31,7 @@ The mob can naturally spawn in biomes matching the following biome tags:
 
 ## Valid Spawn Blocks
 
-The mob may spawn on blocks matching any of the following block tags:
+The Blue Jay may spawn on blocks matching any of the following block tags:
 
 | Block Tag |
 |-----------|
