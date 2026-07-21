@@ -1,8 +1,4 @@
-# Spawn Data
-
-This page describes how the Blue Jay naturally spawns in the world.
-
----
+# Blue Jay Spawn Data
 
 ## Spawn Values
 
@@ -15,8 +11,6 @@ This page describes how the Blue Jay naturally spawns in the world.
 | **Spawn During Day** | ✅ Yes | Whether spawning is allowed during the day. |
 | **Spawn During Night** | ❌ No | Whether spawning is allowed during the night. |
 
----
-
 ## Allowed Biomes
 
 The Blue Jay can naturally spawn in biomes matching the following biome tags:
@@ -26,8 +20,6 @@ The Blue Jay can naturally spawn in biomes matching the following biome tags:
 | `IS_FOREST` |
 | `IS_JUNGLE` |
 | `IS_TAIGA` |
-
----
 
 ## Valid Spawn Blocks
 
