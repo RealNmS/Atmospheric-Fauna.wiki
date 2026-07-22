@@ -1,4 +1,16 @@
-# Blue Jay Spawn Data
+# General
+
+| Property | Value | Description |
+|----------|------:|-------------|
+| **Lifetime** | `3800` | How long the bird can live after spawning. |
+| **Fly Speed** | `0.15` | Max speed of the bird. |
+| **Preferred Flight Height** | 90% chance: `between 2.0 and <15.0` | How far from the ground the bird prefers to fly. |
+|  | 10% chance: `between 7.0 and <30.0` |  |
+| **Max flock size** | `3` | How many birds can fly together in a flock. |
+| **Flies Over Ocean** | ❌ No | If the bird can fly over any biome with the tag `IS_OCEAN`. |
+| **Scare Radius** | `12.5` | From how many blocks the bird gets scared if player gets close when perched. |
+
+# Spawn Data
 
 ## Spawn Values
 
