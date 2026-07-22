@@ -1,4 +1,16 @@
-# Crow Spawn Data
+# General
+
+| Property | Value | Description |
+|----------|------:|-------------|
+| **Lifetime** | `3200` | How long the bird can live after spawning. |
+| **Fly Speed** | `0.25` | Max speed of the bird. |
+| **Preferred Flight Height** | 85% chance: `between 20.0 and <45.0` | How far from the ground the bird prefers to fly. |
+|  | 15% chance: `between 45.0 and <95.0` |  |
+| **Max flock size** | `Unlimited` | How many birds can fly together in a flock. |
+| **Flies Over Ocean** | ✅ Yes | If the bird can fly over any biome with the tag `IS_OCEAN`. |
+| **Scare Radius** | `10.0` | From how many blocks the bird gets scared if player gets close when perched. |
+
+# Spawn Data
 
 ## Spawn Values
 
