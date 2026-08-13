@@ -15,4 +15,6 @@ Browse the documentation for each available species:
 | Bird |
 |------|
 | **[Blue Jay](Blue-Jay)** |
+| **[Common Swift](Common-Swift)** |
 | **[Crow](Crow)** |
+| **[Northern Cardinal](Northern-Cardinal)** |
