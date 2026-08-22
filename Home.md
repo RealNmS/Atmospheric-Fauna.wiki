@@ -6,12 +6,16 @@ This wiki contains everything you need to know about the birds included in the m
 
 > This Wiki will always be showing info about the newest version of the mod. The data might vary between versions.
 
+---
+
 # Birds
 
 Browse the documentation for each available species:
 
 | **[Blue Jay](Blue-Jay)** | **[Common Swift](Common-Swift)** | **[Crow](Crow)** | **[Northern Cardinal](Northern-Cardinal)** |
 |------|------|------|------|
+
+---
 
 # Installation & Configuration
 
