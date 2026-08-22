@@ -39,4 +39,4 @@ For accessing the mod config menu **(optional)**:
 
 ## Configuration
 
-The mod is very customizable and with every update I try to add more toggles and settings. To access the mod's config menu, you need the "optional" mods from the #Installation-&-Configuration section. To get to the config menu you should click "Mods" button in the main/pause menu, then find or search the mods name, after you select it a settings button should display in the corner.
+The mod is very customizable and with every update I try to add more toggles and settings. To access the mod's config menu, you need the "optional" mods from the [Installation & Configuration](#Installation-&-Configuration) section. To get to the config menu you should click "Mods" button in the main/pause menu, then find or search the mods name, after you select it a settings button should display in the corner.
