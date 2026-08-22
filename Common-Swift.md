@@ -3,7 +3,7 @@
 | Property | Value | Description |
 |----------|------:|-------------|
 | **Lifetime** | `4200` | How long the bird can live after spawning. |
-| **Fly Speed** | `0.34` | Max speed of the bird. |
+| **Fly Speed** | `0.30` | Max speed of the bird. |
 | **Preferred Flight Height** | 85% chance: `between 15.0 and <35.0` | How far from the ground the bird prefers to fly. |
 |  | 15% chance: `between 25.0 and <60.0` |  |
 | **Max flock size** | `12` | How many birds can fly together in a flock. |
