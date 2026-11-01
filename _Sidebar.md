@@ -4,7 +4,7 @@
 
 [📜 Changelog](https://github.com/RealNmS/Atmospheric-Fauna/wiki/Changelog)
 
-[📝 Todo List](https://github.com/RealNmS/Atmospheric-Fauna/wiki/Changelog)
+[📝 Todo List](https://github.com/RealNmS/Atmospheric-Fauna/wiki/Todo-List)
 
 # Birds
 
