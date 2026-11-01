@@ -1,3 +1,13 @@
+### quick todo
+
+- dying state with a new texture
+- option for birds to hop small distance on ground when perched (varied by distance and amount depending on bird type)
+- rework README.md (new banner, new showcase images, show off features)
+- update wiki with images
+- config button in the command
+- [add biome configuration](https://github.com/RealNmS/Atmospheric-Fauna/issues/4)
+- 1.20 - 1.21.6 support
+
 ### far future plans
 
 - bugs (like ladybugs, beetles, butterflies)
@@ -13,13 +23,3 @@
 - music (i'm a music producer after all)
 - [fix wynncraft and minebox compatibility](https://github.com/RealNmS/Atmospheric-Fauna/issues/7)
 - rework Crow texture, making it unified with the new texture style
-
-### quick todo
-
-- dying state with a new texture
-- option for birds to hop small distance on ground when perched (varied by distance and amount depending on bird type)
-- rework README.md (new banner, new showcase images, show off features)
-- update wiki with images
-- config button in the command
-- [add biome configuration](https://github.com/RealNmS/Atmospheric-Fauna/issues/4)
-- 1.20 - 1.21.6 support
