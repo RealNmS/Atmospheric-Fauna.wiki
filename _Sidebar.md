@@ -2,7 +2,7 @@
 
 [Installation & Configuration](https://github.com/RealNmS/Atmospheric-Fauna/wiki/Installation-&-Configuration)
 
-[Changelog](url)
+[Changelog](https://github.com/RealNmS/Atmospheric-Fauna/wiki/Changelog)
 
 # Birds
 
