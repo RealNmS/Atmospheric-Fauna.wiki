@@ -1,8 +1,10 @@
-### [Home](https://github.com/RealNmS/Atmospheric-Fauna/wiki)
+### [🏠 Home](https://github.com/RealNmS/Atmospheric-Fauna/wiki)
 
-[Installation & Configuration](https://github.com/RealNmS/Atmospheric-Fauna/wiki/Installation-&-Configuration)
+[⚙️ Installation & Configuration](https://github.com/RealNmS/Atmospheric-Fauna/wiki/Installation-&-Configuration)
 
-[Changelog](https://github.com/RealNmS/Atmospheric-Fauna/wiki/Changelog)
+[📜 Changelog](https://github.com/RealNmS/Atmospheric-Fauna/wiki/Changelog)
+
+[📝 Todo List](https://github.com/RealNmS/Atmospheric-Fauna/wiki/Changelog)
 
 # Birds
 
