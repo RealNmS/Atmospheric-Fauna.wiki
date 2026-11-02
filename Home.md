@@ -12,3 +12,5 @@ This wiki contains everything you need to know about the birds included in the m
 
 | **[Blue Jay](Blue-Jay)** | **[Common Swift](Common-Swift)** | **[Crow](Crow)** | **[Northern Cardinal](Northern-Cardinal)** |
 |------|------|------|------|
+
+---
