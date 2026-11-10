@@ -7,7 +7,6 @@
 - [add biome configuration](https://github.com/RealNmS/Atmospheric-Fauna/issues/4)
 - rework Crow texture, making it unified with the new texture style
 - polish and finish spyglass hud textures
-- unify command visual styles
 
 ### far future plans
 
