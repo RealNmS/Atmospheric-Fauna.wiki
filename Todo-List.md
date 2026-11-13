@@ -10,7 +10,7 @@
 
 - bugs (like ladybugs, beetles, butterflies)
 - more birds
-  - seagull, sparrow, hawk, kingfisher, owl, toucan, shima enaga, ...
+  - seagull, sparrow, hawk, kingfisher, owl, toucan, shima enaga, Great tit, ...
   - for 1.0 update I want every vanilla biome to have at least one biome-specific bird (desert, snowy, mountains, ...)
 - bird variants (different colors / textures)
 - random events (flying in circles above the player for example)
