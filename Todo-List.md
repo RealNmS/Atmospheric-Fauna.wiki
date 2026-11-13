@@ -4,9 +4,7 @@
 - option for birds to hop small distance on ground when perched (varied by distance and amount depending on bird type)
 - rework README.md (new banner, new showcase images, show off features)
 - update wiki with images
-- [add biome configuration](https://github.com/RealNmS/Atmospheric-Fauna/issues/4)
 - rework Crow texture, making it unified with the new texture style
-- barrier block on top of the world, biome check, overworld
 
 ### far future plans
 
@@ -21,4 +19,3 @@
 - quilt support (this won't happen ever, but I want to keep it in mind just in case)
 - sounds (idk where to get them from, might just not add them, will figure it out eventually)
 - music (i'm a music producer after all)
-- [fix wynncraft and minebox compatibility](https://github.com/RealNmS/Atmospheric-Fauna/issues/7)
