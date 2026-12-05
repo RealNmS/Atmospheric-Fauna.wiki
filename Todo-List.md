@@ -5,6 +5,7 @@
 - rework README.md (new banner, new showcase images, show off features)
 - update wiki with images
 - rework Crow texture, making it unified with the new texture style
+- add ingore technical blocks (barrier,...) when spawning as a toggle in config (maybe under advanced settings orr some)
 
 ### far future plans
 
