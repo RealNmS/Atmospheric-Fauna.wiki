@@ -1,3 +1,15 @@
+# v0.6.2 [1.20 - 26.3] `13.11.2026`
+
+- Added custom biome whitelist for each bird in the config [#4](https://github.com/RealNmS/Atmospheric-Fauna/issues/4)
+- Added debug option to show debug logs in in-game chat
+- Redesigned all command feedback messages to be prettier
+- Changed bird background sprite in spyglass hud to my custom one
+- Polished slightly text background sprite in spyglass hud
+- Improved debugging messages for bird spawning
+- Fixed daytime and light level checks when spawning birds (now ignored in dimensions without skylight)
+- Fixed spawning under invisible blocks (barriers, light, structure void) [#7](https://github.com/RealNmS/Atmospheric-Fauna/issues/7)
+- Fixed biome tags not syncing on multiplayer servers [#7](https://github.com/RealNmS/Atmospheric-Fauna/issues/7)
+
 # v0.6.1 [1.20 - 26.3] `08.11.2026`
 
 Bit of a technical update. I was focusing on compatibility and some backend changes. Hopefully the mod-publish-plugin is working as intended, but if it is, I will be releasing more smaller updates in the future. Also added a command to access the config screen without needing mod menu installed, making it possible to change settings when using Synitra Connector. There still might be some bugs, so please report them if you find any.
