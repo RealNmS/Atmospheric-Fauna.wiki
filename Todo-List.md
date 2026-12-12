@@ -1,11 +1,10 @@
 ### quick todo
 
 - dying state with a new texture
-- option for birds to hop small distance on ground when perched (varied by distance and amount depending on bird type)
 - rework README.md (new banner, new showcase images, show off features)
 - update wiki with images
-- rework Crow texture, making it unified with the new texture style
-- add ingore technical blocks (barrier,...) when spawning as a toggle in config (maybe under advanced settings orr some)
+- add ignore technical blocks (barrier,...) when spawning as a toggle in config (maybe under advanced settings or some)
+- fix debug overlay (disappears when opening chat in 26.4)
 
 ### far future plans
 
